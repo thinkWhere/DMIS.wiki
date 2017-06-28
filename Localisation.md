@@ -1,8 +1,10 @@
 DMIS makes use of [Angular 4's internationalisation tools](https://angular.io/guide/i18n). 
 
 ### Annotate the HTML of translatable content
+Example:
 `<h1 i18n="An introduction header for this sample@@introductionHeader">Hello i18n!</h1>`
-Provide a description ('An introduction header for this sample' followed by an ID ('introductionHeader') prefixed with @@. Please see the Angular Internationalisation documentation for more details. 
+
+Provide a description ('An introduction header for this sample' followed by an ID ('introductionHeader') prefixed with @@. Please see the [Angular Internationalisation documentation](https://angular.io/guide/i18n) for more details. 
 
 ### Generate/update the messages file by extracting translatable content
 * Go to the client folder
