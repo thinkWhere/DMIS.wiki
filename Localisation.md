@@ -6,6 +6,8 @@ Example:
 
 Provide a description ('An introduction header for this sample' followed by an ID ('introductionHeader') prefixed with @@. Please see the [Angular Internationalisation documentation](https://angular.io/guide/i18n) for more details. 
 
+You can give strings that are the same, the same ID so it only needs to get translated once.
+
 ### Generate/update the messages file by extracting translatable content
 * Go to the client folder
 `cd client`
