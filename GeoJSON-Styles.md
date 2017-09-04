@@ -1,4 +1,5 @@
 **DAILY_PEOPLE_AFFECTED**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -100,6 +101,7 @@ SET layer_style = '{
 }
 '
 WHERE layer_name = 'wfp_daily_people_affected'`
+```
 
 **DAILY_DISPLACED**
 UPDATE dmis_layers
