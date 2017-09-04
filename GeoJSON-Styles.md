@@ -562,7 +562,7 @@ SET layer_style = '{
 WHERE layer_name = 'wfp_daily_rice'
 ```
 
-**LIGHTNING **
+**LIGHTNING**
 ```json
 UPDATE dmis_layers
 SET layer_style = '{
@@ -589,7 +589,7 @@ SET layer_style = '{
 WHERE layer_name = 'earthnetworks_lightning_points'
 ```
 
-**AT_RISK_VILLAGE **
+**AT_RISK_VILLAGE**
 ```json
 UPDATE dmis_layers
 SET layer_style = '{
