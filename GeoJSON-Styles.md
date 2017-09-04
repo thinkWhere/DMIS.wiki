@@ -1,105 +1,105 @@
 **DAILY_PEOPLE_AFFECTED**
-UPDATE dmis_layers
-SET layer_style = '{
-  "rules": [
-    {
-      "filter": {
-        "propertyName": "AFFPEO",
-        "comparisonType": "BETWEEN",
-        "min": 0,
-		"max": 500
-      },
-      "style": {
-		"geomType": "POLYGON",
-        "fill": {
-          "colour": "rgba(254,240,217,0.7)"
-        },
-        "stroke": {
-          "colour": "rgba(0,0,0,1)",
-          "width": 1
-        },
-		"label": "< 500"
-      }
-    },
-	{
-      "filter": {
-        "propertyName": "AFFPEO",
-        "comparisonType": "BETWEEN",
-        "min": 500,
-		"max": 1000
-      },
-      "style": {
-		"geomType": "POLYGON",
-        "fill": {
-          "colour": "rgba(253,204,138,0.7)"
-        },
-        "stroke": {
-          "colour": "rgba(0,0,0,1)",
-          "width": 1
-        },
-		"label": "500 - 1000"
-      }
-    },
-	{
-      "filter": {
-        "propertyName": "AFFPEO",
-        "comparisonType": "BETWEEN",
-        "min": 1000,
-		"max": 1500
-      },
-      "style": {
-		"geomType": "POLYGON",
-        "fill": {
-          "colour": "rgba(252,141,89,0.7)"
-        },
-        "stroke": {
-          "colour": "rgba(0,0,0,1)",
-          "width": 1
-        },
-		"label": "1000 - 1500"
-      }
-    },
-	{
-      "filter": {
-        "propertyName": "AFFPEO",
-        "comparisonType": "BETWEEN",
-        "min": 1500,
-		"max": 2001
-      },
-      "style": {
-		"geomType": "POLYGON",
-        "fill": {
-          "colour": "rgba(227,74,51,0.7)"
-        },
-        "stroke": {
-          "colour": "rgba(0,0,0,1)",
-          "width": 1
-        },
-		"label": "1500 - 2000"
-      }
-    },
-	{
-      "filter": {
-        "propertyName": "AFFPEO",
-        "comparisonType": "GREATER_THAN",
-        "min": 2000
-      },
-	  "style": {
-		"geomType": "POLYGON",
-        "fill": {
-          "colour": "rgba(179,0,0,0.7)"
-        },
-        "stroke": {
-          "colour": "rgba(0,0,0,1)",
-          "width": 1
-        },
-		"label": "> 2000"
-      }
-    }
-  ]
-}
-'
-WHERE layer_name = 'wfp_daily_people_affected'
+`UPDATE dmis_layers`
+`SET layer_style = '{`
+  `"rules": [`
+    `{`
+      `"filter": {`
+        `"propertyName": "AFFPEO",`
+        `"comparisonType": "BETWEEN",`
+        `"min": 0,`
+		`"max": 500`
+      `},`
+      `"style": {`
+		`"geomType": "POLYGON",`
+        `"fill": {`
+          `"colour": "rgba(254,240,217,0.7)"`
+        `},`
+        `"stroke": {`
+          `"colour": "rgba(0,0,0,1)",`
+          `"width": 1`
+        `},`
+		`"label": "< 500"`
+      `}`
+    `},`
+	`{`
+      `"filter": {`
+        `"propertyName": "AFFPEO",`
+        `"comparisonType": "BETWEEN",`
+        `"min": 500,`
+		`"max": 1000`
+      `},`
+      `"style": {`
+		`"geomType": "POLYGON",`
+        `"fill": {`
+          `"colour": "rgba(253,204,138,0.7)"`
+        `},`
+        `"stroke": {`
+          `"colour": "rgba(0,0,0,1)",`
+          `"width": 1`
+        `},`
+		`"label": "500 - 1000"`
+      `}`
+    `},`
+	`{`
+      `"filter": {`
+        `"propertyName": "AFFPEO",`
+        `"comparisonType": "BETWEEN",`
+        `"min": 1000,`
+		`"max": 1500`
+      `},`
+      `"style": {`
+		`"geomType": "POLYGON",`
+        `"fill": {`
+          `"colour": "rgba(252,141,89,0.7)"`
+        `},`
+        `"stroke": {`
+          `"colour": "rgba(0,0,0,1)",`
+          `"width": 1`
+        `},`
+		`"label": "1000 - 1500"`
+      `}`
+    `},`
+	`{`
+      `"filter": {`
+        `"propertyName": "AFFPEO",`
+        `"comparisonType": "BETWEEN",`
+        `"min": 1500,`
+		`"max": 2001`
+      `},`
+      `"style": {`
+		`"geomType": "POLYGON",`
+        `"fill": {`
+          `"colour": "rgba(227,74,51,0.7)"`
+        `},`
+        `"stroke": {`
+          `"colour": "rgba(0,0,0,1)",`
+          `"width": 1`
+        `},`
+		`"label": "1500 - 2000"`
+      `}`
+    `},`
+	`{`
+      `"filter": {`
+        `"propertyName": "AFFPEO",`
+        `"comparisonType": "GREATER_THAN",`
+        `"min": 2000`
+      `},`
+	  `"style": {`
+		`"geomType": "POLYGON",`
+        `"fill": {`
+          `"colour": "rgba(179,0,0,0.7)"`
+        `},`
+        `"stroke": {`
+          `"colour": "rgba(0,0,0,1)",`
+          `"width": 1`
+        `},`
+		`"label": "> 2000"`
+      `}`
+    `}`
+  `]`
+`}`
+`'`
+`WHERE layer_name = 'wfp_daily_people_affected'`
 
 **DAILY_DISPLACED**
 UPDATE dmis_layers
