@@ -104,6 +104,7 @@ WHERE layer_name = 'wfp_daily_people_affected'`
 ```
 
 **DAILY_DISPLACED**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -204,8 +205,9 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'wfp_daily_displaced'
-
+```
 **DAILY_DEATHS**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -248,8 +250,9 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'wfp_daily_deaths'
-
+```
 **DAILY_PUMPWELLS**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -292,8 +295,9 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'wfp_daily_pumpwells'
-
+```
 **DAILY_HEALTH_CENTER**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -336,8 +340,10 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'wfp_daily_healthcenter'
+```
 
 **DAILY_SCHOOL**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -380,8 +386,10 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'wfp_daily_school'
+```
 
 **DAILY_ROAD**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -442,8 +450,10 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'wfp_daily_road'
+```
 
 **DAILY_BRIDGE**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -486,8 +496,10 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'wfp_daily_bridge'
+```
 
 **DAILY_RICE**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -548,8 +560,10 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'wfp_daily_rice'
+```
 
 **LIGHTNING **
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -573,8 +587,10 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'earthnetworks_lightning_points'
+```
 
 **AT_RISK_VILLAGE **
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -609,8 +625,10 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'ktm_pcdm_at_risk_village'
+```
 
 **AT_RISK_COMMUNES**
+```json
 UPDATE dmis_layers
 SET layer_style = '{
   "rules": [
@@ -653,3 +671,4 @@ SET layer_style = '{
   ]
 }'
 WHERE layer_name = 'ktm_pcdm_at_risk_commune'
+```
