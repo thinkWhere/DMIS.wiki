@@ -672,3 +672,106 @@ SET layer_style = '{
 }'
 WHERE layer_name = 'ktm_pcdm_at_risk_commune'
 ```
+
+**Affected Wells**
+```json
+UPDATE dmis_layers
+SET layer_style = '{
+  "rules": [
+	{
+      "style": {
+		"geomType": "POINT",
+        "text": {
+          "text": "\uf043",
+          "font": "normal 15px FontAwesome",
+          "fill": {
+            "colour": "rgba(255,255,255,0.7)"
+          },
+          "stroke": {
+            "colour": "rgba(8,11,150,1)",
+            "width": 2
+          }
+        },
+		"label": "Affected well"
+      }
+    }
+  ]
+}'
+WHERE layer_name = 'ktm_pcdm_affected_wells'
+```
+**Affected Health Centres**
+```json
+UPDATE dmis_layers
+SET layer_style = '{
+  "rules": [
+	{
+      "style": {
+		"geomType": "POINT",
+        "text": {
+          "text": "\uf067",
+          "font": "normal 15px FontAwesome",
+          "fill": {
+            "colour": "rgba(240,20,12,0.7)"
+          },
+          "stroke": {
+            "colour": "rgba(240,20,12,1)",
+            "width": 2
+          }
+        },
+		"label": "Affected health centre"
+      }
+    }
+  ]
+}'
+WHERE layer_name = 'ktm_pcdm_affected_healthcenter'
+```
+
+**Affected Schools**
+```json
+UPDATE dmis_layers
+SET layer_style = '{
+  "rules": [
+	{
+      "style": {
+		"geomType": "POINT",
+        "text": {
+          "text": "\uf19d",
+          "font": "normal 15px FontAwesome",
+          "fill": {
+            "colour": "rgba(255,255,255,0.7)"
+          },
+          "stroke": {
+            "colour": "rgba(0,0,0,1)",
+            "width": 2
+          }
+        },
+		"label": "Affected school"
+      }
+    }
+  ]
+}'
+WHERE layer_name = 'ktm_pcdm_affected_school'
+```
+
+**Affected Roads**
+```json
+UPDATE dmis_layers
+SET layer_style = '{
+  "rules": [
+	{
+      "style": {
+		"geomType": "LINE",
+        "fill": {
+          "colour": "rgba(240,20,12,0.7)"
+        },
+        "stroke": {
+          "colour": "rgba(240,20,12,1)",
+          "width": 2
+        },
+		"label": "Affected road"
+      }
+    }
+  ]
+}'
+WHERE layer_name = 'ktm_pcdm_affected_road'
+```
