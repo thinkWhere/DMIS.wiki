@@ -1,3 +1,13 @@
+**Style Definition**
+Every style can have one or more rules. Each rule has a style attached with an optional filter. 
+
+## Filter options
+Comparison types supported are 'BETWEEN', 'EQUALS' and 'GREATER_THAN'.
+
+## Style options
+Styles can have a geomType of 'POLYGON', 'POINT' and 'LINE'.
+The actual styles are defined with a fill (colour), stroke (colour and width) and text (which includes fill, stroke and font).
+
 **DAILY_PEOPLE_AFFECTED**
 ```json
 UPDATE dmis_layers
