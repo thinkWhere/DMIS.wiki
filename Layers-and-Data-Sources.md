@@ -1,4 +1,12 @@
 # General
+## Supported types
+The DMIS app supports different types of data. The JavaScript application can display ArcGIS REST, GeoJSON and WMS layers.
+### ArcGIS REST 
+Layers can be setup to point to an external ArcGIS REST service. At the moment only one ArcGIS REST layer is setup and can be identified (Pacific Disaster Center). 
+### GeoJSON
+GeoJSON layers are styled using a style definition documented here (TODO: add link). The data is stored in the database table dmis_data. The data_source column in dmis_data links to the column layer_source in the table dmis_layers. 
+### WMS
+These layers are setup and styled on GeoServer.
 
 ## Adding a layer
 Adding a layer to the application is done by adding the layer to the database tables.
