@@ -51,6 +51,7 @@ Source: http://arcgis.pdc.org/arcgis/rest/services/global_public/pdc_integrated_
 ## Processing
 No processing is required.  
 ## Visualising
+Because this is an external service, no styling is required.
 ## Adding to app
 See instructions above. The layer type should be 'arcgisrest' in the dmis_layers database table and the layer source should be set to the REST endpoint. 
 
