@@ -9,7 +9,7 @@ GeoJSON layers are styled using a style definition documented [here](https://git
 These layers are setup and styled on GeoServer.
 
 ## Adding a layer
-Adding a layer to the application is done by adding the layer to the database tables.
+Adding a layer to the application is done by adding the layer to the database tables. For adding the data source and styling it, see the sections below.
 1. Add a row to dmis_layers. This is where layers are stored that are available to the app.
 * **layer_id** is automatically generated
 * **layer_name** should match the GeoServer name if the layer is stored in GeoServer 
