@@ -1,12 +1,7 @@
-# Static data 
-TODO - Lea
-
-TODO - Martin
-
+# Static data (Lea + Martin)
 **Category**: Preparedness
 
 ## Data 
-TODO - Linda
 
 Format: Shapefiles
 
@@ -14,8 +9,7 @@ Source:
 
 ## Processing
 
-# Pacific Disaster Center
-
+# Pacific Disaster Center (Linda)
 **Category**: Incidents and Warnings
 
 ## Data
@@ -25,9 +19,7 @@ Source:
 
 ## Processing 
 
-# Weather (Earth Networks Lightning)
-TODO - Iain and Linda
-
+# Weather (Earth Networks Lightning) (Iain and Linda)
 **Category**: Incidents and Warnings
 
 ## Data 
@@ -37,9 +29,7 @@ Source:
 
 ## Processing
 
-# NCDM 
-TODO - Linda
-
+# NCDM (Linda)
 **Category**: Incidents and Warnings and Assessment and Response
 
 ## Data 
