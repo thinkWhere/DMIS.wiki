@@ -1,4 +1,5 @@
 # General
+
 ## Adding a layer
 Adding a layer to the application is done by adding the layer to the database tables.
 1. Add a row to dmis_layers. This is where layers are stored that are available to the app.
@@ -28,6 +29,8 @@ Source:
 
 ## Processing
 ## Visualising
+## Adding to app
+See instructions above. The layer type should be 'wms' in the dmis_layers database table and the layer source should be set to the GeoServer layer name.
 
 # Pacific Disaster Center (Linda)
 **Category**: Incidents and Warnings
@@ -35,11 +38,13 @@ Source:
 ## Data
 Format: ArcGIS WMS 
 
-Source: 
+Source: http://arcgis.pdc.org/arcgis/rest/services/global_public/pdc_integrated_active_hazards/MapServer
 
 ## Processing
 No processing is required.  
-## Visualising 
+## Visualising
+## Adding to app
+See instructions above. The layer type should be 'arcgisrest' in the dmis_layers database table and the layer source should be set to the REST endpoint. 
 
 # Weather (Earth Networks Lightning) (Iain and Linda)
 **Category**: Incidents and Warnings
@@ -51,6 +56,7 @@ Source:
 
 ## Processing
 ## Visualising
+## Adding to app
 
 # NCDM (Linda)
 **Category**: Incidents and Warnings and Assessment and Response
@@ -62,3 +68,4 @@ Source:
 
 ## Processing 
 ## Visualising
+## Adding to app
