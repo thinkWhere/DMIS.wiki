@@ -2,7 +2,9 @@
 
 **Category**: Preparedness
 
-**Data source**: Shapefiles
+### Data 
+Format: Shapefiles
+Source:
 
 TODO - Lea
 
@@ -12,7 +14,9 @@ TODO - Martin
 
 **Category**: Incidents and Warnings
 
-**Data source**: ArcGIS WMS 
+### Data
+Format: ArcGIS WMS 
+Source:
 
 TODO - Linda
 
@@ -20,7 +24,9 @@ TODO - Linda
 
 **Category**: Incidents and Warnings
 
-**Data source**: CSV?
+### Data 
+Format: CSV?
+Source:
 
 TODO - Iain and Linda
 
@@ -28,6 +34,8 @@ TODO - Iain and Linda
 
 **Category**: Incidents and Warnings and Assessment and Response
 
-**Data source**: ESRI JSON
+### Data 
+Format: ESRI JSON
+Source: 
 
 TODO - Linda
