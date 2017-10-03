@@ -1,6 +1,6 @@
 # General
 ## Supported types
-The DMIS app supports different types of data. The JavaScript application can display ArcGIS REST, GeoJSON and WMS layers.
+The DMIS app supports different types of data. The application can display ArcGIS REST, GeoJSON and WMS layers.
 ### ArcGIS REST 
 Layers can be setup to point to an external ArcGIS REST service. At the moment only one ArcGIS REST layer is setup and can be identified (Pacific Disaster Center). 
 ### GeoJSON
