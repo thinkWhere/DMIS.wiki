@@ -7,7 +7,7 @@ Format: Shapefiles
 
 Source:
 
-Processing: 
+### Processing
 
 TODO - Lea
 
@@ -22,7 +22,7 @@ Format: ArcGIS WMS
 
 Source:
 
-Processing: 
+### Processing 
 
 TODO - Linda
 
@@ -35,7 +35,7 @@ Format: CSV
 
 Source:
 
-Processing: 
+### Processing
 
 TODO - Iain and Linda
 
@@ -48,6 +48,6 @@ Format: ESRI JSON
 
 Source: 
 
-Processing: 
+### Processing 
 
 TODO - Linda
