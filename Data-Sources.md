@@ -1,53 +1,50 @@
 # Static data 
+TODO - Lea
+
+TODO - Martin
 
 **Category**: Preparedness
 
-### Data 
+## Data 
+TODO - Linda
+
 Format: Shapefiles
 
 Source:
 
-### Processing
-
-TODO - Lea
-
-TODO - Martin
+## Processing
 
 # Pacific Disaster Center
 
 **Category**: Incidents and Warnings
 
-### Data
+## Data
 Format: ArcGIS WMS 
 
 Source:
 
-### Processing 
-
-TODO - Linda
+## Processing 
 
 # Weather (Earth Networks Lightning)
+TODO - Iain and Linda
 
 **Category**: Incidents and Warnings
 
-### Data 
+## Data 
 Format: CSV
 
 Source:
 
-### Processing
-
-TODO - Iain and Linda
+## Processing
 
 # NCDM 
+TODO - Linda
 
 **Category**: Incidents and Warnings and Assessment and Response
 
-### Data 
+## Data 
 Format: ESRI JSON
 
 Source: 
 
-### Processing 
-
-TODO - Linda
+## Processing 
