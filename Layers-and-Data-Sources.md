@@ -85,6 +85,7 @@ Supported data sources:
 * ktm_pcdm_at_risk_commune
 * ktm_pcdm_at_risk_village
 * ktm_pcdm_data_daily_actual (this is the data source for multiple layers)
+
 In the API the ESRI JSON is converted to GeoJSON which is sent to the app.
 
 ## Visualising
