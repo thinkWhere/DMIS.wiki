@@ -38,7 +38,7 @@ Source:
 ## Processing
 ## Visualising
 ## Adding to app
-See instructions above. The layer type should be 'wms' in the dmis_layers database table and the layer source should be set to the GeoServer layer name.
+See instructions for [adding a layer](https://github.com/thinkWhere/DMIS/wiki/Layers-and-Data-Sources#adding-a-layer). The layer type should be 'wms' in the dmis_layers database table and the layer source should be set to the GeoServer layer name.
 
 # Pacific Disaster Center (Linda)
 **Category**: Incidents and Warnings
@@ -53,7 +53,7 @@ No processing is required.
 ## Visualising
 Because this is an external service, no styling is required.
 ## Adding to app
-See instructions above. The layer type should be 'arcgisrest' in the dmis_layers database table and the layer source should be set to the REST endpoint. 
+See instructions for [adding a layer](https://github.com/thinkWhere/DMIS/wiki/Layers-and-Data-Sources#adding-a-layer).  The layer type should be 'arcgisrest' in the dmis_layers database table and the layer source should be set to the REST endpoint. 
 
 # Weather (Earth Networks Lightning) (Iain and Linda)
 **Category**: Incidents and Warnings
@@ -69,7 +69,7 @@ Source:
 The vector data is styled using a [style definition](https://github.com/thinkWhere/DMIS/wiki/GeoJSON-Styles) which supports basic styles. This style is stored in the database in the dmis_layers table and is sent to the app. The app then converts this style into an OpenLayers style.
 
 ## Adding to app
-See instructions above. The layer type should be 'geojson' in the dmis_layers database table and the layer source should be set to the name of the data source that is stored in the DB. 
+See instructions for [adding a layer](https://github.com/thinkWhere/DMIS/wiki/Layers-and-Data-Sources#adding-a-layer).  The layer type should be 'geojson' in the dmis_layers database table and the layer source should be set to the name of the data source that is stored in the DB. 
 
 # NCDM (Linda)
 **Category**: Incidents and Warnings and Assessment and Response
@@ -97,4 +97,4 @@ In the API the ESRI JSON is converted to GeoJSON which is sent to the app.
 The vector data is styled using a [style definition](https://github.com/thinkWhere/DMIS/wiki/GeoJSON-Styles) which supports basic styles. This style is stored in the database in the dmis_layers table and is sent to the app. The app then converts this style into an OpenLayers style.
 
 ## Adding to app
-See instructions above. The layer type should be 'geojson' in the dmis_layers database table and the layer source should be set to the name of the data source that is stored in the DB. 
+See instructions for [adding a layer](https://github.com/thinkWhere/DMIS/wiki/Layers-and-Data-Sources#adding-a-layer).  The layer type should be 'geojson' in the dmis_layers database table and the layer source should be set to the name of the data source that is stored in the DB. 
