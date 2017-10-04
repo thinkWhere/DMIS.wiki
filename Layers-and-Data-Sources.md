@@ -64,8 +64,12 @@ Format: CSV
 Source:
 
 ## Processing
+
 ## Visualising
+The vector data is styled using a [style definition](https://github.com/thinkWhere/DMIS/wiki/GeoJSON-Styles) which supports basic styles. This style is stored in the database in the dmis_layers table and is sent to the app. The app then converts this style into an OpenLayers style.
+
 ## Adding to app
+See instructions above. The layer type should be 'geojson' in the dmis_layers database table and the layer source should be set to the name of the data source that is stored in the DB. 
 
 # NCDM (Linda)
 **Category**: Incidents and Warnings and Assessment and Response
