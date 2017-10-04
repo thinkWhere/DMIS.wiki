@@ -73,8 +73,22 @@ Source:
 ## Data 
 Format: ESRI JSON
 
-Source: 
+Source: ESRI JSON files supplied by PIN 
 
 ## Processing 
+PIN uses an API to push ESRI JSON data to the database. /api/v1/data/{data_source}. The API will return the most recent version of the data to the app. Only certain data_sources are accepted for NCDM layers at the moment. The API will have to get updated if a new data source needs to get added.
+Supported data sources:
+* ktm_pcdm_affected_healthcenter
+* ktm_pcdm_affected_road
+* ktm_pcdm_affected_school
+* ktm_pcdm_affected_wells
+* ktm_pcdm_at_risk_commune
+* ktm_pcdm_at_risk_village
+* ktm_pcdm_data_daily_actual (this is the data source for multiple layers)
+In the API the ESRI JSON is converted to GeoJSON which is sent to the app.
+
 ## Visualising
+The vector data is styled using a [style definition](https://github.com/thinkWhere/DMIS/wiki/GeoJSON-Styles) which supports basic styles. This style is stored in the database in the dmis_layers table and is sent to the app. The app then converts this style into an OpenLayers style.
+
 ## Adding to app
+See instructions above. The layer type should be 'geojson' in the dmis_layers database table and the layer source should be set to the name of the data source that is stored in the DB. 
