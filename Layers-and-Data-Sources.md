@@ -26,7 +26,7 @@ This is where layer information such as layer title and groups is stored in both
 * **layer_group** - the app orders the layers by group on exact match so make sure there are no spelling mistakes
 * **layer_copyright** 
 
-# Static data (Lea + Martin)
+# Static data 
 **Category**: Preparedness
 
 ## Data 
@@ -40,7 +40,7 @@ Source:
 ## Adding to app
 See instructions for [adding a layer](https://github.com/thinkWhere/DMIS/wiki/Layers-and-Data-Sources#adding-a-layer). The layer type should be 'wms' in the dmis_layers database table and the layer source should be set to the GeoServer layer name.
 
-# Pacific Disaster Center (Linda)
+# Pacific Disaster Center 
 **Category**: Incidents and Warnings
 
 ## Data
@@ -55,7 +55,7 @@ Because this is an external service, no styling is required.
 ## Adding to app
 See instructions for [adding a layer](https://github.com/thinkWhere/DMIS/wiki/Layers-and-Data-Sources#adding-a-layer).  The layer type should be 'arcgisrest' in the dmis_layers database table and the layer source should be set to the REST endpoint. 
 
-# Weather (Earth Networks Lightning) (Iain and Linda)
+# Weather (Earth Networks Lightning) 
 **Category**: Incidents and Warnings
 
 ## Data 
@@ -71,7 +71,7 @@ The vector data is styled using a [style definition](https://github.com/thinkWhe
 ## Adding to app
 See instructions for [adding a layer](https://github.com/thinkWhere/DMIS/wiki/Layers-and-Data-Sources#adding-a-layer).  The layer type should be 'geojson' in the dmis_layers database table and the layer source should be set to the name of the data source that is stored in the DB. 
 
-# NCDM (Linda)
+# NCDM 
 **Category**: Incidents and Warnings and Assessment and Response
 
 ## Data 
