@@ -80,7 +80,7 @@ Format: ESRI JSON
 Source: ESRI JSON files supplied by PIN 
 
 ## Processing 
-PIN uses an API to push ESRI JSON data to the database - POST /api/v1/data/{data_source}. The data can be updated by pushing a new version of the data to the API. A new row will be created in the DB to store the data and another API will return the most recent version of the data to the app. Only certain data_sources are accepted for NCDM layers at the moment. The POST /api/v1/data/{data_source} API will have to get updated if a new data source needs to get added.
+PIN uses an API to push ESRI JSON data to the database - POST /api/v1/data/{data_source}. The data can be updated by pushing a new version of the data to the API. A new row will be created in the DB (table dmis_data) to store the data and another API will return the most recent version of the data to the app. Only certain data_sources are accepted for NCDM layers at the moment. The POST /api/v1/data/{data_source} API will have to get updated if a new data source needs to get added.
 
 Supported data sources:
 * ktm_pcdm_affected_healthcenter
