@@ -1,12 +1,15 @@
 # General
 ## Supported types
 The DMIS app supports different types of data. The application can display ArcGIS REST, GeoJSON and WMS layers.
+
 ### ArcGIS REST 
-Layers can be setup to point to an external ArcGIS REST service. At the moment only one ArcGIS REST layer is setup and can be identified (Pacific Disaster Center). 
+Layers can be setup to point to an external ArcGIS REST service. At the moment only one ArcGIS REST layer is setup and can be identified (Pacific Disaster Center). Legend images are created using the ArcGIS REST service as well. Because only one icon needed to be displayed for the Pacific Disaster Center, any future additional ArcGIS REST layers will also only have one icon. 
+
 ### GeoJSON
-GeoJSON layers are styled using a style definition documented [here](https://github.com/thinkWhere/DMIS/wiki/GeoJSON-Styles). The data is stored in the database table dmis_data. The data_source column in dmis_data links to the column layer_source in the table dmis_layers. 
+GeoJSON layers are styled using a style definition documented [here](https://github.com/thinkWhere/DMIS/wiki/GeoJSON-Styles). The data is stored in the database table dmis_data. The data_source column in dmis_data links to the column layer_source in the table dmis_layers. Layer legends are generated in the app using the style definition.
+
 ### WMS
-These layers are setup and styled on GeoServer.
+These layers are setup and styled on GeoServer. Layer legends come from GeoServer as well.
 
 ## Adding a layer
 Adding a layer to the application is done by adding the layer to the database tables. For adding the data source and styling it, see the sections below.
