@@ -31,4 +31,4 @@ Welcome to the DMIS wiki!
                                               +----------+                   +---------+
 
 
-Created with www.asciiflow.com[Asciiflow]
+Created with www.asciiflow.com
