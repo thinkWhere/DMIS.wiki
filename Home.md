@@ -1,7 +1,31 @@
 Welcome to the DMIS wiki!
 
-​```sequence
-Alice->Bob: Hello Bob, how are you?
-Note right of Bob: Bob thinks
-Bob-->Alice: I am good thanks!
-​```
+                                         +------------------+
+                                         |                  |
+                                         |   App            |
+                                         |   Angular 4      |
+                                         |   Bootstrap      |
+      +----------------------------------+   OpenLayers     |
+      |                                  |   SASS           |
+      |                   +--------------+                  |
+      |                   |              +--------+---------+
+      |                   |                       |
+      |                   |                       |
+      |                   |                       |
+      |                   |              +--------v---------+
+      |                   |              |                  |
+      |                   |              |                  |
+      |                   |              |   Python REST    |
+      |                   |              |       API        |
+      |                   |              |                  |
+      |                   |              +----------+-------+
+      |                   |                         |
+      |                   |                         |
+      |                   |                         |
+      |                   |                   +-----v----+                   +---------+
++-----v----+     +--------v---------+         |          |                   |         |
+|          |     |                  |         |          | dmis_layers       |  AWS S3 |   Earth Networks
+|   OSM    |     | PDC ArcGIS REST  |         |  DMIS DB | dmis_layer_info   |         |   Lightning data
+|          |     |                  |         |          | dmis_data         |         |   (CSV)
++----------+     +------------------+         |          | dmis_users        |         |
+                                              +----------+                   +---------+
