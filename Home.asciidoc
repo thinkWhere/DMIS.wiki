@@ -29,3 +29,6 @@ Welcome to the DMIS wiki!
 |          |     |                  |         |          | dmis_data         |         |   (CSV)
 +----------+     +------------------+         |          | dmis_users        |         |
                                               +----------+                   +---------+
+
+
+Created with www.asciiflow.com[Asciiflow]
