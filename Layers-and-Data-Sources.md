@@ -34,12 +34,38 @@ This is where layer information such as layer title and groups is stored in both
 
 ## Data 
 
-Format: Shapefiles
+Format: Shapefiles and raster
 
-Source:
+Source: People in Need
 
 ## Processing
+The static data delivered by PIN was firstly pre-processed to explore all the information found in them. The format,  size, attributes, coordinate reference system, features and any other extra information required for the processing step were summarized in an excel file called “data_review”. (Might we could include the data in a table by a link?). The data was also displayed in QGIS software making sure all the layers were displaying their attributes and coordinate reference system correctly.
+
+The prioritized data by PIN are enumerated below:
+
+-	Geographic borders: formed by layers Admin Boundary 0, Admin Boundary 1, Admin Boundary 2, and Admin Boundary 3 (the last 3 were merged in one single layer in the app).
+-	Population: population data was provided classified for males, females, and also categorized by age. It was then decided to use the population density (raster file) to represent the distribution of the population along the country.
+-	Number of households: this data was not provided but it was represented by the family attribute found in the layer named “Population Com CBD”.
+-	Health Facility locations: there were 4 layers (Health Posts, Health Centre, Referral Hospital, and Health_Od?????) providing different categories of health centres as well as their locations. All of them were displayed.
+-	Evacuation Sites: the evacuation sites were provided in 3 different layers, one of them enclosing the information of all the evacuation centres found in the other 2, which corresponded to two different provinces.
+
+Secondary data uploaded for the project were:
+
+-	Roads (named as “rdsl”).
+-	Dams.
+-	Flood Extent taking place next to the hydrological sources (lakes, rivers, and dams).
+-	Rivers and Lakes.
+-	Tributaries.
+-	Total population: total population for males and females were added from the layer named “Population Com CBD” and displayed.
+-	Cambodia settlements. Need to be reported
+
 ## Visualising
+The styling of the layers were done initially in QGIS to make some trials to show the customer and to upload them in to the Geoserver using the Database (DB) Management and PostGIS in QGIS. In order to find all the layers uploaded and styled, it is only required to use the word “Cambodia” in the SEARCH box, and all the static layers will appear.
+
+The final styling was done in Geoserver, using the Styled Layer Descriptor (SLD) language and the YSLD occasionally. The styling for population density, roads, dams, flood extent, lakes and rivers, canals, tributaries, and administration boundaries layers were selected from the MangoMaps offer by the WFP Cambodia Interactive Mapping Platform (https://mangomap.com/chanvibol/maps/69179022-f3a2-11e4-8120-22000b368f7c/Humanitarian-Response-Forum--HRF----Cambodia:-CODs-and-FODs#). The rest of the layers were styled following the customer desire.
+
+The styles used for all the layers are found in the “Style” subsection of “DATA” section. It will be enough to search the word “Cambodia” to find all the styles used for each layers.
+
 ## Adding to app
 See instructions for [adding a layer](https://github.com/thinkWhere/DMIS/wiki/Layers-and-Data-Sources#adding-a-layer). The layer type should be 'wms' in the dmis_layers database table and the layer source should be set to the GeoServer layer name.
 
