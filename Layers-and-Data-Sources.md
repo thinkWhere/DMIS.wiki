@@ -36,10 +36,10 @@ This is where layer information such as layer title and groups is stored in both
 
 Format: Shapefiles and raster
 
-Source: People in Need
+Source: People in Need (PIN)
 
 ## Processing
-The static data delivered by PIN was firstly pre-processed to explore all the information found in them. The format,  size, attributes, coordinate reference system, features and any other extra information required for the processing step were summarized in an excel file called “data_review”. (Might we could include the data in a table by a link?). The data was also displayed in QGIS software making sure all the layers were displaying their attributes and coordinate reference system correctly.
+The static data delivered by PIN was firstly pre-processed to explore all the information found in them. The format,  size, attributes, coordinate reference system, features and any other extra information required for the processing step were summarized in an excel file called [data_review](T:\Operations\Projects\1859_PeopleInNeed\DMIS\Project Documents\data\data_review.xlsx)“data_review”. The data was also displayed in QGIS software making sure all the layers were displaying their attributes and coordinate reference system correctly.
 
 The prioritized data by PIN are enumerated below:
 
@@ -57,7 +57,7 @@ Secondary data uploaded for the project were:
 -	Rivers and Lakes.
 -	Tributaries.
 -	Total population: total population for males and females were added from the layer named “Population Com CBD” and displayed.
--	Cambodia settlements. Need to be reported
+-	Cambodia settlements. Data was downloaded from [https://www.humanitartianresponse.info/](https://www.humanitarianresponse.info/sites/www.humanitarianresponse.info/files/datasets/settlements.zip).  The data consisted of four shapefiles comprising of Province Towns, District Towns, Communes and Villages.  The layers were combined into one shapefile, and a 'TYPE' field added to describe the settlement type.  These types were:'PROVINCE', 'DISTRICT', 'COMMUNE' and 'VILLAGE'.  More information regarding the data can be found [here](T:\Operations\Projects\1859_PeopleInNeed\DMIS\Project Documents\data\DMIS\settlements\Cambodia Settlements Data.docx).
 
 ## Visualising
 The styling of the layers were done initially in QGIS to make some trials to show the customer and to upload them in to the Geoserver using the Database (DB) Management and PostGIS in QGIS. In order to find all the layers uploaded and styled, it is only required to use the word “Cambodia” in the SEARCH box, and all the static layers will appear.
