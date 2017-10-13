@@ -46,7 +46,7 @@ The prioritized data by PIN are enumerated below:
 -	Geographic borders: formed by layers Admin Boundary 0, Admin Boundary 1, Admin Boundary 2, and Admin Boundary 3 (the last 3 were merged in one single layer in the app).
 -	Population: population data was provided classified for males, females, and also categorized by age. It was then decided to use the population density (raster file) to represent the distribution of the population along the country.
 -	Number of households: this data was not provided but it was represented by the family attribute found in the layer named “Population Com CBD”.
--	Health Facility locations: there were 4 layers (Health Posts, Health Centre, Referral Hospital, and Health_Od?????) providing different categories of health centres as well as their locations. All of them were displayed.
+-	Health Facility locations: there were 4 layers (Health Posts, Health Centre, Referral Hospital, and Operational District (OD) Hospital) providing different categories of health centres as well as their locations. All of them were displayed.
 -	Evacuation Sites: the evacuation sites were provided in 3 different layers, one of them enclosing the information of all the evacuation centres found in the other 2, which corresponded to two different provinces.
 
 Secondary data uploaded for the project were:
