@@ -90,9 +90,10 @@ See instructions for [adding a layer](https://github.com/thinkWhere/DMIS/wiki/La
 ## Data 
 Format: CSV
 
-Source:
+Source: S3 - Cambodia lightning data is supplied by Earth Networks who push lightning strike data to S3 every 5 minutes.  Data is stored in the **tw-dmis** bucket in S3.
 
 ## Processing
+The CSV data is transformed into a geojson document and stored in the database.  The transform process is managed by the following service which is documented: [earthnetworks_service.py](https://github.com/thinkWhere/DMIS/blob/develop/server/services/mapping/earthnetworks_service.py)
 
 ## Visualising
 The vector data is styled using a [style definition](https://github.com/thinkWhere/DMIS/wiki/GeoJSON-Styles) which supports basic styles. This style is stored in the database in the dmis_layers table and is sent to the app. The app then converts this style into an OpenLayers style.
