@@ -28,7 +28,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "< 500"
       }
@@ -47,7 +47,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "500 - 1000"
       }
@@ -66,7 +66,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "1000 - 1500"
       }
@@ -85,7 +85,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "1500 - 2000"
       }
@@ -103,7 +103,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "> 2000"
       }
@@ -133,7 +133,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "< 100"
       }
@@ -152,7 +152,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "100 - 200"
       }
@@ -171,7 +171,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "200 - 300"
       }
@@ -190,7 +190,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "300 - 400"
       }
@@ -208,7 +208,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "> 400"
       }
@@ -235,7 +235,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "None affected/damaged"
       }
@@ -253,7 +253,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "Death reported"
       }
@@ -280,7 +280,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "None affected/damaged"
       }
@@ -298,7 +298,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "Pump wells affected"
       }
@@ -325,7 +325,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "None affected/damaged"
       }
@@ -343,7 +343,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "Health center affected"
       }
@@ -371,7 +371,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "None affected/damaged"
       }
@@ -389,7 +389,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "Schools affected"
       }
@@ -417,7 +417,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "None affected/damaged"
       }
@@ -435,7 +435,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "< 1000 meters"
       }
@@ -453,7 +453,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "> 1000 meters"
       }
@@ -481,7 +481,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "None affected/damaged"
       }
@@ -499,7 +499,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "Bridge affected"
       }
@@ -527,7 +527,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "None affected/damaged"
       }
@@ -545,7 +545,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "< 500 Ha"
       }
@@ -563,7 +563,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "> 500 Ha"
       }
@@ -656,7 +656,7 @@ SET layer_style = '{
         },
         "stroke": {
           "colour": "rgba(0,0,0,1)",
-          "width": 1
+          "width": 0.3
         },
 		"label": "< 80%"
       }
