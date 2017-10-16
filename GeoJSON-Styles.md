@@ -406,7 +406,7 @@ SET layer_style = '{
   "rules": [
     {
       "filter": {
-        "propertyName": "AFF_R_AL",
+        "propertyName": "AFFLR_AL",
         "comparisonType": "EQUALS",
         "value": 0
       },
@@ -424,7 +424,7 @@ SET layer_style = '{
     },
 	{
       "filter": {
-        "propertyName": "AFF_R_AL",
+        "propertyName": "AFFLR_AL",
         "comparisonType": "EQUALS",
         "value": 1
       },
@@ -442,7 +442,7 @@ SET layer_style = '{
     },
 	{
       "filter": {
-        "propertyName": "AFF_R_AL",
+        "propertyName": "AFFLR_AL",
         "comparisonType": "EQUALS",
         "value": 2
       },
